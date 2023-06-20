@@ -34,7 +34,7 @@ This mod adds a new mob, the moth! During Pride Month (June 1st - June 31st), th
 ## Name Variations
 You can also obtain the pride variations via using a nametag of the respective name.
 
-[Variation Theme -> "name"]
+Variation Theme -> "name"
 
 - Trans Variation -> "trans"
 - LGBT (Rainbow Colouring) -> "lgbt"
