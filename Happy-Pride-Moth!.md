@@ -1,4 +1,4 @@
-This mod adds a new mob, the moth! During Pride Month (June 1st - June 31st), the colouring of these creatures are pride-themed! The currently implemented colours/patterns for the mod are listed below!
+This mod adds a new mob, the moth! During Pride Month (June 1st - June 31st), the colouring of these creatures are pride-themed! The currently implemented colours/patterns for the mod are listed below! (somewhat outdated)
 
 ## Pride Colouring(s)
 - Trans
