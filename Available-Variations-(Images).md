@@ -1,4 +1,4 @@
-Pride & Non-Pride Colourations/Variations!
+Pride & Non-Pride Colourations/Variations! (outdated)
 
 <img src="https://github.com/DakotaPride/Pride-Moths/assets/82760983/3388c574-3de1-42cd-8084-c073633d749f" width="930" height="233">
 
