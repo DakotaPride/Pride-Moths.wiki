@@ -31,6 +31,7 @@ There are even some foods from other mods that are favoured by Moths!
 - [Create: Garnished] Cashew Sorbet Scoop
 
 ### Disliked Foods (Damaging Items)
+#### Discontinued feature
 There are, however, some foods that Moths dislike and will actively hurt the creature. Though, these items are only from other mods and not added with just Happy Pride Moth! installed.
 
 - [Farmer's Delight] Bacon And Eggs
@@ -40,6 +41,7 @@ There are, however, some foods that Moths dislike and will actively hurt the cre
 - [Create: Garnished] Slime Drop (of any kind)
 
 ### Allergic Foods (Deadly Items)
+#### Discontinued feature
 There are even some foods that will kill Moths. Again, these items are only from other mods and not added with just Happy Pride Moth! installed.
 
 - [Farmer's Delight] Barbeque Stick
