@@ -11,5 +11,10 @@ When breaking the Moth Enclosure, with or without silk touch, you'll notice that
 
 You can rename the Moth Enclosure in an anvil for convenience sake. Currently, this is just QOL for the user and doesn't affect anything whatsoever.
 
+## Screenshots
+<img src="https://github.com/user-attachments/assets/f659dbab-6569-4993-aa01-93a3055e11f4" width="600px">
+<br><br>
+<img src="https://github.com/user-attachments/assets/da45ffaf-4156-4e05-90b5-6c347918fc22" width="600px">
+
 ## Future plans [ 2025-03-24 ]
 Really, there isn't much more that I want to do with this feature. However, I do want to implement some easter eggs relating to the custom name stuff for the block, such as fun decorative patterns on the sides.
