@@ -1,7 +1,7 @@
 # Happy Pride Moth!
 
 ## Usage
-There is not much of a use aside from being aesthetically pleasing to look at. However, similar to how turtle scutes are obtained, once a baby Moth has grown - a piece of Moth Fuzz will drop from it. This item can be used to make a Fuzzy Carpet, which slows down any hostile mob. [A small showcase video can be found here!](https://www.youtube.com/watch?v=1HuCLAU-Cgw)
+There is not much of a use aside from being aesthetically pleasing to look at. However, similar to how turtle scutes are obtained, once a baby Moth has grown - a piece of Moth Fuzz will drop from it. You could also get Moth Fuzz from utilising a [Moth Enclosure](https://github.com/DakotaPride/Pride-Moths/wiki/Moth-Enclosures), but you'll first need to collect 3 Moth Fuzz before crafting it. This item can be used to make a Fuzzy Carpet, which slows down any hostile mob. [A small showcase video can be found here!](https://www.youtube.com/watch?v=1HuCLAU-Cgw)
 
 ## Feeding
 Just like a lot of other creatures, Moths do enjoy a good meal! Though, what <strong>does</strong> a moth consume?
