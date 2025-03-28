@@ -1,5 +1,8 @@
 # Happy Pride Moth!
 
+## Disclaimer!
+This feature is finalised in Minecraft 1.21 and up utilising the built-in data components system which allows for the Moth Enclosure to carry it's contents, display them in the tooltip, and then be placed back down containing the filled moth jars. However, in versions below that, the Moth Enclosure will drop its contents when broken similar to how Chiseled Bookshelves work normally. This could change in the future, but for the time being, be careful when breaking a large amount of these blocks while they are filled.
+
 ## Usage
 You can store up to 3 filled jars with moths in them within this block similar to how one might store books in a chiselled bookshelf.
 
