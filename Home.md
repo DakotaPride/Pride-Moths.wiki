@@ -35,43 +35,6 @@ There are even some foods from other mods that are favoured by Moths!
 - [Create: Garnished] Venerable Delicacy (of any kind)
 - [Create: Garnished] Cashew Sorbet Scoop
 
-### Disliked Foods (Damaging Items)
-#### Discontinued feature
-There are, however, some foods that Moths dislike and will actively hurt the creature. Though, these items are only from other mods and not added with just Happy Pride Moth! installed.
-
-- [Farmer's Delight] Bacon And Eggs
-- [Farmer's Delight] Pasta With Meatballs
-- [Farmer's Delight] Pasta With Mutton Chop
-- [Create: Garnished] Mastic Paste (of any kind)
-- [Create: Garnished] Slime Drop (of any kind)
-
-### Allergic Foods (Deadly Items)
-#### Discontinued feature
-There are even some foods that will kill Moths. Again, these items are only from other mods and not added with just Happy Pride Moth! installed.
-
-- [Farmer's Delight] Barbeque Stick
-- [Farmer's Delight] Chicken Sandwich
-- [Farmer's Delight] Hamburger
-- [Farmer's Delight] Bacon Sandwich
-- [Farmer's Delight] Mutton Wrap
-- [Farmer's Delight] Salmon Roll
-- [Farmer's Delight] Cod Roll
-- [Farmer's Delight] Beef Stew
-- [Farmer's Delight] Fish Stew
-- [Farmer's Delight] Chicken Stew
-- [Farmer's Delight] Baked Cod Stew
-- [Farmer's Delight] Roasted Mutton Chops
-- [Farmer's Delight] Steak And Potatoes
-- [Farmer's Delight] Grilled Salmon
-- [Farmer's Delight] Roasted Chicken
-- [Farmer's Delight] Honey Glazed Ham
-- [Create: Garnished] Mulch
-- [Create: Garnished] Mud Pie
-- [Create: Garnished] Gloomy Gathering
-- [Create: Garnished] Porkchop And Graze
-- [Create: Garnished] Fishy Surprise
-- [Create: Garnished] Ghandercken
-
 ## Spawning
 Moths can spawn in both Plains and Cherry Grove biomes
 
