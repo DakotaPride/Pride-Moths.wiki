@@ -42,3 +42,5 @@ Moths can spawn in both Plains and Cherry Grove biomes
 There is a rare chance for the moth to be a golden colour when spawning naturally.
 
 During Pride Month (the month of June) these moths spawn as their pride-themed variations.
+
+Additional information regarding spawning conditions, can be found [here](https://github.com/DakotaPride/Pride-Moths/wiki/Variations#spawning).
