@@ -1,8 +1,5 @@
 # Happy Pride Moth!
 
-## **NOTE**
-**Not all variants listed are present in-game as of May 1st, 2025. Some variants listed will be added, however, in the Pride Month 2025 update that is (hopefully) on June 1st, 2025. Up until then, some information available may not be entirely accurate, but are available as preparation for the update.**
-
 ## Name Tags
 
 Using a name tag with a given pride identity on a fully-grown moth will give that moth the respective texture. But, what names are valid for this to function? Look right underneath! <strong>Some secondary cases may not yet be implemented. The first name in the "Valid Names" list will always work, however.</strong>
