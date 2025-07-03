@@ -6,6 +6,8 @@ There is not much of a use aside from being aesthetically pleasing to look at. H
 ## Transporting
 There are a couple of ways added by Happy Pride Moth! to transport your moths, though you could just use a lead if you so wish. The first way is to craft some Glass Jars, utilising 5 pieces of Glass in a boat shape with a piece of Leather in the empty slot in a crafting grid. Right-clicking a moth will capture it inside of the Glass Jar! It will save the entity data, including the variation and the name of the moth, so no worries there!
 
+If you wish to release the moth from it's jar, simply shift+right-click the ground with the given jar in-hand and it will be free!
+
 Extending off of Glass Jars, which you'll need for this, you can also utilise [Moth Enclosure](https://github.com/DakotaPride/Pride-Moths/wiki/Moth-Enclosures) to transport your moths. Right-clicking a Glass Jar with a moth contained within will fill one of the 3 slots that a Moth Enclosure has at a given time.
 
 ## Feeding
